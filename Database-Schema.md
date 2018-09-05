@@ -9,8 +9,8 @@
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-index on username, unique: true
-index on session_token, unique: true
+* index on username, unique: true
+* index on session_token, unique: true
 
 # companies
 ***
@@ -26,19 +26,26 @@ index on session_token, unique: true
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| user_id  | int  | not null, indexed, foreign key  |
+| transaction_type  | string  | not null,[buy,sell,deposit,withdraw]  |
+| company_id  | int  | foreign key  |
+| shares  | int  |   |
+| price  | decimal  |   |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+
+* index on user_id
+
 
 # watchlist memberships
 ***
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| Content Cell  | Content Cell  | Content Cell  |
+| user_id  | int  | not null, indexed, foreign key  |
+| company_id  | int  | not null, indexed, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+
+* index on user_id
+* index on company_id

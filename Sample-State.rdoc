@@ -13,16 +13,19 @@
         name: "Coca-Cola",
         ticker: "KO",
         about: "The Coca-Cola Co. engages in the manufacture, market, and sale of non-alcoholic beverages which include 
-        sparkling beverages and still beverages such as waters; enhanced waters; juices and juice drinks; ready-to-drink 
-        teas and coffees; and energy and sports drinks. Its brands include Coca-Cola, Diet Coke, Coca-Cola Zero, Fanta, 
-        Sprite, Minute Maid, Georgia, Powerade, Del Valle, Schweppes, Aquarius, Minute Maid Pulpy, Dasani, Simply, Glaceau 
-        Vitaminwater, Bonaqua, Gold Peak, Fuze Tea, Glaceau Smartwater, and Ice Dew."
+                sparkling beverages and still beverages such as waters; enhanced waters; juices and juice drinks; ready-to- 
+                drink teas and coffees; and energy and sports drinks. Its brands include Coca-Cola, Diet Coke, Coca-Cola 
+                Zero, Fanta, Sprite, Minute Maid, Georgia, Powerade, Del Valle, Schweppes, Aquarius, Minute Maid Pulpy, 
+                Dasani, Simply, Glaceau Vitaminwater, Bonaqua, Gold Peak, Fuze Tea, Glaceau Smartwater, and Ice Dew.."
 
       },
       10: {
         id: 10,
         name: "General Electric",
-        ticker: "GE"
+        ticker: "GE",
+        about: "General Electric Company, also called GE, is an American multinational conglomerate corporation 
+                headquartered in Boston, Massachusetts. In 2011 GE was ranked 68th largest firm in the United States by 
+                gross revenue."
       }
     }
   },

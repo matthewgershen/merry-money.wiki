@@ -17,9 +17,13 @@
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| Content Cell  | Content Cell  | Content Cell  |
+| name  | string  | not null  |
+| symbol  | string  | not null  |
+| info  | string  | not null |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+
+* info will end up being multiple fields, but I am unsure what will be dynamically pulled from an API (52 weeks high, PE ratio, etc.) and what I will store
 
 # transactions
 ***

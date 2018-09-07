@@ -1,6 +1,7 @@
 # API Endpoints
 
 ### users
+* GET /api/users - return all users
 * POST /api/users - sign up
 
 ### session

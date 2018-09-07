@@ -1,3 +1,12 @@
+Our components are organized as follows:
+
+* Root
+* * *App
+* * * NavBar
+* * * (main component goes here)
+
+The following routes, defined in App, will render components below NavBar
+
 * / (when not logged in)
 `splash`
 

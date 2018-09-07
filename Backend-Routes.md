@@ -1,1 +1,18 @@
-Placeholder
+# API Endpoints
+
+### users
+* POST /api/users - sign up
+
+### session
+* POST /api/session - log in
+* DELETE /api/session - log out
+
+### companies
+* GET /api/companies - returns relevant companies (filtered by data/params)
+* GET /api/companies/:id - returns company
+
+
+### transactions
+* GET /api/transactions - returns relevant transactions (filtered by data/params)
+* POST /api/transactions - creates a transactions
+

@@ -25,6 +25,15 @@
 
 * info will end up being multiple fields, but I am unsure what will be dynamically pulled from an API (52 weeks high, PE ratio, etc.) and what I will store
 
+# portfolio
+***
+| column name   | data type | details  |
+| ------------- | ------------- | ------------- |
+| id | int  | not null, primary key |
+| userid  | int  | not null, foreign key  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
 # transactions
 ***
 | column name   | data type | details  |

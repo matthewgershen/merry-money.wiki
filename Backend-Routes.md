@@ -8,6 +8,11 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
+### portfolio
+* GET /api/portfolios - returns portfolio information
+
+
+
 ### companies
 * GET /api/companies - returns relevant companies (filtered by data/params)
 * GET /api/companies/:id - returns company

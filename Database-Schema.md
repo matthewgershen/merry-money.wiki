@@ -3,9 +3,15 @@
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| email/username  | string  | not null, indexed, unique |
+| email  | string  | not null, indexed, unique |
 | password_digest | string  | not null  |
 | session_token  | string  | not null, indexed, unique  |
+| first name  | string  | not null |
+| last name  | string  | not null |
+| street address  | string  | not null |
+| city  | string  | not null |
+| state  | string  | not null |
+| zip  | int  | not null |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 

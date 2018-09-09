@@ -36,9 +36,10 @@
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| userid  | int  | not null, foreign key  |
+| user_id  | int  | not null, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+
 
 # transactions
 ***
@@ -46,6 +47,7 @@
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
 | user_id  | int  | not null, indexed, foreign key  |
+| portfolio_id  | int  | not null, indexed, foreign key  |
 | transaction_type  | string  | not null,[buy,sell,deposit,withdraw]  |
 | company_id  | int  | foreign key  |
 | shares  | int  |   |

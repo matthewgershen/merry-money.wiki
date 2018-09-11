@@ -6,9 +6,9 @@
 | email  | string  | not null, indexed, unique |
 | password_digest | string  | not null  |
 | session_token  | string  | not null, indexed, unique  |
-| first name  | string  | not null |
-| last name  | string  | not null |
-| street address  | string  |  |
+| first_name  | string  | not null |
+| last_name  | string  | not null |
+| street_address  | string  |  |
 | city  | string  |  |
 | state  | string  |  |
 | zip  | int  |  |

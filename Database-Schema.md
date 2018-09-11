@@ -8,10 +8,10 @@
 | session_token  | string  | not null, indexed, unique  |
 | first name  | string  | not null |
 | last name  | string  | not null |
-| street address  | string  | not null |
-| city  | string  | not null |
-| state  | string  | not null |
-| zip  | int  | not null |
+| street address  | string  |  |
+| city  | string  |  |
+| state  | string  |  |
+| zip  | int  |  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 

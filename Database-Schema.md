@@ -23,9 +23,8 @@
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
-| name  | string  | not null  |
 | symbol  | string  | not null  |
-| info  | string  | not null |
+| name  | string  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 

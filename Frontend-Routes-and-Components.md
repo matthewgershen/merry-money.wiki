@@ -3,7 +3,19 @@ Our components are organized as follows:
 * Root
 * * App
 * * * NavBar
-* * * (main component goes here)
+* * * * Search
+* * * Splash Page
+* * * Login
+* * * Signup
+* * * Watchlist
+* * * * Chart
+* * * Transaction
+* * * StockContainer
+* * * * Chart
+* * * * Stock Info
+* * * * News
+* * * Portfolio
+* * * * News
 
 The following routes, defined in App, will render components below NavBar
 
@@ -15,7 +27,7 @@ The following routes, defined in App, will render components below NavBar
 `search`
 `portfolio chart`
 `Watchlist container`
-`Watchlist item`
+
 
 * /login
 `login form`
@@ -23,16 +35,10 @@ The following routes, defined in App, will render components below NavBar
 * /signup
 `signup form`
 
-* /collections/:collectionsliceid (filtered based on collections)
-`stock index`
 
 * /stocks/:id
 `price chart`
 `transaction form`
 `company info container`
 `company about`
-`company collections`
 `company news`
-`company analysis`
-`company earnings`
-`company history`

@@ -31,15 +31,20 @@
 * index on symbol, unique: true
 * index on name, unique: true
 
-# portfolio
+# portfolio_snapshots
 ***
 | column name   | data type | details  |
 | ------------- | ------------- | ------------- |
 | id | int  | not null, primary key |
 | user_id  | int  | not null, foreign key  |
+| cash  | decimal  | not null  |
+| assets  | decimal  | not null  |
+| total_value  | decimal  | not null  |
+| date  | date  | not null  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
+* index on user_id
 
 # transactions
 ***
@@ -56,6 +61,7 @@
 | updated_at  | datetime  | not null  |
 
 * index on user_id
+* index on company_id
 
 
 # watchlist memberships

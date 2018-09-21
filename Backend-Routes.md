@@ -23,5 +23,5 @@
 * GET /api/transactions - returns relevant transactions (filtered by data/params)
 * POST /api/transactions - creates a transactions
 
-## watchlist memberships
+### watchlist memberships
 * GET /api/transactions - returns relevant watchlist memberships (filtered by data/params)
